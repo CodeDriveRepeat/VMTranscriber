@@ -282,3 +282,5 @@ If you encounter any issues or have questions:
 ---
 
 **Happy Transcribing! 🎵✨**
+
+[View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/VMTranscriber)
